@@ -4,4 +4,5 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="CppGameEngine/CppGameEngine.vcxproj" Id="c3924a7e-fe14-4789-bf90-7e900fe6c1e6" />
+  <Project Path="third_party/SDL/VisualC/SDL/SDL.vcxproj" Id="81ce8daf-ebb2-4761-8e45-b71abcca8c68" />
 </Solution>
